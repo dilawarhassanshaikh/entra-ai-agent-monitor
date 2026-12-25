@@ -19,7 +19,8 @@ Microsoft Entra ID.
 This tool is designed for **visibility only**, not enforcement.
 ---
 ## How AI agents are represented in Entra ID
-Microsoft Entra ID does not have a native “AI agent” object.
+[Microsoft Entra Agent ID](https://learn.microsoft.com/en-us/entra/agent-id/what-are-agent-identities) supports dedicated agent identities. This monitor uses broader application signals. A flagged [service principal](https://learn.microsoft.com/en-us/graph/api/resources/serviceprincipal) alone does not establish that an application is an agent, and the report is not a complete inventory of Agent ID identities.
+
 In this report, **AI agents are represented as**:
 - Enterprise Applications
 - App registrations / Service Principals
